@@ -1,10 +1,13 @@
 ## Order Create
 > all methods accept content-type: "application / json"
-   {
+id - send 0
+city - city name
+
+`  {
 "order": {
-          "id": 0, // and send - 0
+          "id": 0, 
           "address": {
-            "id": 0, // and send - 0
+            "id": 0, 
             "city": "spb", // city name
             "apartment": "1", // apartment
             "street2": "1", // do not need to fill, but must send
@@ -27,4 +30,4 @@
       "orderStatus": 0 // send 0
     },
     "srcWalletNumber": "W / 05880709" // selected purse for payment of the order
-    }
+    }` 
