@@ -1,5 +1,5 @@
-### ## Order Create
-
+## Order Create
+> all methods accept content-type: "application / json"
    {
 "order": {
           "id": 0, // and send - 0
